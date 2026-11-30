@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="canonical" href="https://soel.gg{{path}}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Soel">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="https://soel.gg{{path}}">
+  <meta property="og:image" content="https://soel.gg{{og_image}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@soeldev">
+
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/main.js" defer></script>
+</head>
+<body class="{{body_class}}"{{body_style}}>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/" aria-label="Soel home">
+        {{icon:logo}}
+        <span class="brand-word">SOEL</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/#games" {{current:games}}>Games</a>
+        <a href="/studio/" {{current:studio}}>Studio</a>
+        <a href="/news/" {{current:news}}>News</a>
+        <a href="/careers/" {{current:careers}}>Careers</a>
+        <a href="/contact/" {{current:contact}}>Contact</a>
+        <a class="btn btn-primary btn-sm header-cta" href="https://www.roblox.com/communities/504512158/Soel-LLC#!/about" target="_blank" rel="noopener">
+          {{icon:roblox}} Join on Roblox
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+{{body}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="Soel home">
+            {{icon:logo}}
+            <span class="brand-word">SOEL</span>
+          </a>
+          <p>An independent game studio building worlds people come back to.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer: Games">
+          <h2 class="footer-heading">Games</h2>
+          <ul>
+            {{games:footer}}
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Footer: Studio">
+          <h2 class="footer-heading">Studio</h2>
+          <ul>
+            <li><a href="/studio/">About</a></li>
+            <li><a href="/news/">News</a></li>
+            <li><a href="/careers/">Careers</a></li>
+            <li><a href="/press/">Press kit</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Footer: Support">
+          <h2 class="footer-heading">Support</h2>
+          <ul>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/contact/#faq">FAQ</a></li>
+            <li><a href="/legal/privacy/">Privacy</a></li>
+            <li><a href="/legal/terms/">Terms</a></li>
+            <li><a href="/legal/fan-content/">Fan content</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; <span data-year>2026</span> Soel LLC. All rights reserved.
+          <div class="footer-note">Not affiliated with or endorsed by Roblox Corporation.</div>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.roblox.com/communities/504512158/Soel-LLC#!/about" target="_blank" rel="noopener" aria-label="Roblox">{{icon:roblox}}</a>
+          <a href="https://x.com/soeldev" target="_blank" rel="noopener" aria-label="X">{{icon:x}}</a>
+          <a href="https://www.tiktok.com/@soeldev" target="_blank" rel="noopener" aria-label="TikTok">{{icon:tiktok}}</a>
+          <a href="https://www.twitch.tv/soeldev" target="_blank" rel="noopener" aria-label="Twitch">{{icon:twitch}}</a>
+          <a href="https://www.youtube.com/@devsoel" target="_blank" rel="noopener" aria-label="YouTube">{{icon:youtube}}</a>
+          <a href="mailto:hello@soel.gg" aria-label="Email">{{icon:mail}}</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

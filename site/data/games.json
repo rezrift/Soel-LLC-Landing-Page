@@ -1,0 +1,181 @@
+{
+  "games": [
+    {
+      "slug": "hungry-cube",
+      "name": "Hungry Cube",
+      "status": "live",
+      "visible": true,
+      "hero": true,
+      "featured": false,
+      "isNew": true,
+      "showStats": true,
+      "genre": "Survival",
+      "accent": "#ff5577",
+      "tagline": "Feed it... or else.",
+      "blurb": "Feed it... or else. Keep the cube full, because nobody wants to find out what happens when it gets hungry.",
+      "placeId": 135802981731116,
+      "robloxUrl": "https://www.roblox.com/games/135802981731116/Hungry-Cube",
+      "image": "/assets/games/hungry-cube-night-960.jpg",
+      "imageAlt": "A giant grinning cube with glowing eyes under a red moon",
+      "heroImage": "/assets/games/hungry-cube-day.jpg",
+      "heroPosition": "center 40%",
+      "homeImage": "/assets/games/hungry-cube-night.jpg",
+      "homePosition": "62% center",
+      "about": "Out in the fields lives a cube. It smiles. It waits. And it is always hungry.\n\nHungry Cube is a survival game where you and other players keep the cube fed. Gather food, work together, and keep it happy, because when its stomach runs empty the smile changes and you'll be the next snack.",
+      "warning": "",
+      "featuresTitle": "What you'll do",
+      "features": [
+        { "icon": "food", "title": "Feed the cube", "text": "Find food and bring it back before the cube gets hungry." },
+        { "icon": "users", "title": "Survive together", "text": "Servers hold up to 50 players. Team up with your crew to keep it fed." },
+        { "icon": "moon", "title": "Day turns to night", "text": "It's friendly in the sunshine. When the red moon rises, it is not." },
+        { "icon": "alert", "title": "Don't be the snack", "text": "Let it starve and it comes looking for something else to eat." }
+      ],
+      "gallery": [
+        { "image": "/assets/games/hungry-cube-night.jpg", "alt": "The giant cube grinning under a red moon" },
+        { "image": "/assets/games/hungry-cube-day.jpg", "alt": "A smiling pink cube next to an apple, with a giant dark cube grinning behind it" },
+        { "image": "/assets/games/hungry-cube-crew.jpg", "alt": "A crew of Roblox characters in hard hats and gear, with the cube looming behind them" }
+      ],
+      "updates": [
+        { "date": "October 2026", "title": "Hungry Cube launches", "text": "The cube is awake. Our newest game is live on Roblox." }
+      ],
+      "faq": [
+        { "q": "Is Hungry Cube free?", "a": "Yes. Hungry Cube is free to play on Roblox, on PC, phone, tablet and console." },
+        { "q": "Can I play with friends?", "a": "Yes. Servers hold up to 50 players, so bring your whole crew." }
+      ],
+      "details": [
+        { "label": "Genre", "value": "Survival" },
+        { "label": "Platform", "value": "Roblox" },
+        { "label": "Server size", "value": "Up to 50" },
+        { "label": "Released", "value": "Oct 2026" },
+        { "label": "Developer", "value": "Soel LLC" }
+      ]
+    },
+    {
+      "slug": "midnight-hours",
+      "name": "Midnight Hours",
+      "status": "live",
+      "visible": true,
+      "hero": false,
+      "featured": true,
+      "featuredLabel": "Our biggest game",
+      "isNew": false,
+      "showStats": true,
+      "peakPlayers": 1600,
+      "genre": "Survival horror",
+      "accent": "#8fb3ff",
+      "tagline": "You wake up at 1 AM. There's a knock at the door. Survive until 5 AM, and don't let it find you.",
+      "blurb": "Something is hunting you after 1am. Board up windows, manage your phone, and don't get caught.",
+      "placeId": 10005865562,
+      "robloxUrl": "https://www.roblox.com/games/10005865562/Midnight-Hours",
+      "image": "/assets/games/midnight-hours.png",
+      "imageAlt": "A red creature bursts through a doorway, caught in a flashlight beam",
+      "heroImage": "/assets/games/midnight-hours.png",
+      "heroPosition": "35% 30%",
+      "about": "It's 1 AM and you can't sleep. Then something knocks. Midnight Hours is a story-driven survival horror game: board up the windows, keep an eye on your phone, and stay hidden until morning.\n\nSince launching in 2022, Midnight Hours has been played more than 30 million times and favorited by over 240,000 players. And there are more endings on the way.",
+      "warning": "Midnight Hours has flashing lights, loud noises and jumpscares. Headphones recommended.",
+      "featuresTitle": "How to survive",
+      "features": [
+        { "icon": "moon", "title": "Make it to 5 AM", "text": "Four hours. One house. Something outside that wants in." },
+        { "icon": "window", "title": "Board up the windows", "text": "Every way in is a way for it to reach you." },
+        { "icon": "phone", "title": "Manage your phone", "text": "It's your lifeline, and it's also the brightest thing in the room." },
+        { "icon": "eye", "title": "Find every ending", "text": "What you do in the dark changes how the night ends." }
+      ],
+      "gallery": [
+        { "image": "/assets/games/midnight-hours.png", "alt": "A red creature bursts through a doorway, caught in a flashlight beam" }
+      ],
+      "updates": [
+        { "date": "November 2026", "title": "30 million visits", "text": "Thank you for staying up with us." },
+        { "date": "August 2026", "title": "Latest update", "text": "Fixes and improvements. More endings are on the way." },
+        { "date": "June 2022", "title": "Midnight Hours launches", "text": "The first knock at the door." }
+      ],
+      "faq": [
+        { "q": "Is Midnight Hours too scary for younger players?", "a": "It's a horror game with jumpscares, loud sounds and flashing lights. If those bother you, play with the volume down or with someone else in the room." },
+        { "q": "Can I play with friends?", "a": "Midnight Hours is built as a solo story, and it's scariest that way. Your friends can join the same server and play their own nights." },
+        { "q": "Can I make videos of Midnight Hours?", "a": "Yes, and you can monetize them. See our [fan content policy](/legal/fan-content/)." }
+      ],
+      "details": [
+        { "label": "Genre", "value": "Survival horror" },
+        { "label": "Mode", "value": "Solo story" },
+        { "label": "Platform", "value": "Roblox" },
+        { "label": "Favorites", "value": "240K+" },
+        { "label": "Released", "value": "June 2022" },
+        { "label": "Developer", "value": "Soel LLC" }
+      ]
+    },
+    {
+      "slug": "asmr-dominoes",
+      "name": "ASMR Dominoes",
+      "status": "live",
+      "visible": false,
+      "hero": false,
+      "featured": false,
+      "isNew": false,
+      "showStats": true,
+      "genre": "Sandbox · Relaxing",
+      "accent": "#f2b45a",
+      "tagline": "Drag, build, topple, repeat. Put your headphones on and build the most satisfying chain you can.",
+      "blurb": "Drag, build, and topple oddly satisfying domino chains. Click-and-drag procedural placement makes huge builds effortless.",
+      "placeId": 98004862449180,
+      "robloxUrl": "https://www.roblox.com/games/98004862449180/ASMR-Dominoes",
+      "image": "/assets/games/asmr-dominoes.png",
+      "imageAlt": "A long chain of blue dominoes toppling in a wave",
+      "heroImage": "/assets/games/asmr-dominoes.png",
+      "heroPosition": "70% center",
+      "about": "ASMR Dominoes is a relaxing building game about one simple joy: watching a long line of dominoes fall. Click and drag to lay down a chain instantly, tip the first one, and enjoy the wave.\n\nBigger chains earn more Dominoes, which unlock new skins, sounds and effects. Build alone, or build together with friends in a shared world.",
+      "warning": "",
+      "featuresTitle": "Features",
+      "features": [
+        { "icon": "hand", "title": "Drag to build", "text": "Click-and-drag placement lays huge chains in seconds." },
+        { "icon": "blocks", "title": "Topple in waves", "text": "Bigger chains mean bigger payouts." },
+        { "icon": "sound", "title": "30+ skins and sounds", "text": "Unlock skins, ASMR sounds and effects to collect." },
+        { "icon": "users", "title": "Build with friends", "text": "Share a world, build together and show off your best chains." }
+      ],
+      "gallery": [
+        { "image": "/assets/games/asmr-dominoes.png", "alt": "A long chain of blue dominoes toppling in a wave" }
+      ],
+      "updates": [
+        { "date": "October 2026", "title": "Latest update", "text": "New content and improvements." },
+        { "date": "August 2026", "title": "ASMR Dominoes launches", "text": "The first chain falls." }
+      ],
+      "faq": [
+        { "q": "Is ASMR Dominoes free?", "a": "Yes. It's free to play on Roblox, on PC, phone, tablet and console." },
+        { "q": "Can I build with friends?", "a": "Yes. Everyone on a server builds in the same shared world." }
+      ],
+      "details": [
+        { "label": "Genre", "value": "Sandbox · Relaxing" },
+        { "label": "Platform", "value": "Roblox" },
+        { "label": "Server size", "value": "Up to 16" },
+        { "label": "Released", "value": "Aug 2026" },
+        { "label": "Developer", "value": "Soel LLC" }
+      ]
+    },
+    {
+      "slug": "shoes",
+      "name": "SHOES",
+      "status": "in-development",
+      "visible": true,
+      "hero": false,
+      "featured": false,
+      "isNew": false,
+      "showStats": false,
+      "genre": "Coming soon",
+      "accent": "#ff5a6e",
+      "tagline": "Our next game is in the workshop. We're not saying much yet, but you'll hear it here first.",
+      "blurb": "Our next game is in development. Details are coming soon.",
+      "placeId": null,
+      "robloxUrl": null,
+      "image": "/assets/games/shoes.png",
+      "imageAlt": "A stitched rainbow-patchwork creature with a gaping mouth full of teeth and a tag that reads 'Slug, don't touch!'",
+      "heroImage": null,
+      "heroPosition": "center",
+      "about": "",
+      "warning": "",
+      "featuresTitle": "",
+      "features": [],
+      "gallery": [],
+      "updates": [],
+      "faq": [],
+      "details": []
+    }
+  ]
+}

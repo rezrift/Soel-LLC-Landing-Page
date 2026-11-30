@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "soel-website",
+      "runtimeExecutable": "powershell.exe",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\tanne\\Downloads\\soel-website\\scripts\\serve.ps1", "-Root", "C:\\Users\\tanne\\Downloads\\soel-website\\site", "-Port", "4321"],
+      "port": 4321
+    }
+  ]
+}

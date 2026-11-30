@@ -1,0 +1,136 @@
+# Soel dashboard (Sveltia CMS) — edits site/data/games.json in the GitHub repo.
+# Saving commits to GitHub, and the "Build and deploy site" workflow publishes it.
+
+backend:
+  name: github
+  repo: rezrift/Soel-LLC-Landing-Page
+  branch: main
+
+media_folder: site/assets/games
+public_folder: /assets/games
+site_url: https://soel.gg
+display_url: https://soel.gg
+logo:
+  src: /assets/logo.png
+
+collections:
+  - name: games
+    label: Games
+    icon: sports_esports
+    files:
+      - name: games
+        label: Game list
+        file: site/data/games.json
+        fields:
+          - name: games
+            label: Games
+            label_singular: Game
+            widget: list
+            hint: "Drag to reorder (this is the order on the site). Turn off 'Show on website' to hide a game without deleting it."
+            summary: "{{fields.name}} ({{fields.status}})"
+            collapsed: true
+            fields:
+              # --- Basics ---
+              - { name: name, label: Name, widget: string }
+              - name: slug
+                label: Web address
+                widget: string
+                hint: "Lowercase letters, numbers and dashes. The page will be soel.gg/games/<this>/. Don't change it for a live game, or links will break."
+                pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "Use lowercase letters, numbers and dashes only"]
+              - name: status
+                label: Status
+                widget: select
+                options:
+                  - { label: Live, value: live }
+                  - { label: In development, value: in-development }
+                default: live
+
+              # --- What shows where ---
+              - { name: visible, label: Show on website, widget: boolean, default: true }
+              - { name: hero, label: Use as home page banner, widget: boolean, default: false, hint: "Only one game should have this on." }
+              - { name: featured, label: Feature on home page, widget: boolean, default: false, hint: "The big spotlight section under the banner. Only one game." }
+              - { name: featuredLabel, label: Spotlight label, widget: string, required: false, hint: "Small text above the name in the spotlight, e.g. 'Our biggest game'." }
+              - { name: isNew, label: Show 'New' badge, widget: boolean, default: false }
+              - { name: showStats, label: Show live player and visit counts, widget: boolean, default: false, hint: "Tip: leave off until a game has a solid audience." }
+              - { name: peakPlayers, label: All-time peak players, widget: number, value_type: int, required: false, hint: "Highest concurrent players ever (e.g. 1600). The site shows this or the tracked peak, whichever is higher." }
+
+              # --- Roblox ---
+              - { name: robloxUrl, label: Roblox game link, widget: string, required: false }
+              - { name: placeId, label: Roblox place ID, widget: number, value_type: int, required: false, hint: "The number in the Roblox link. Used for live stats." }
+
+              # --- Text ---
+              - { name: genre, label: Genre, widget: string, required: false }
+              - { name: tagline, label: Tagline, widget: text, required: false, hint: "One or two sentences under the name on the game page." }
+              - { name: blurb, label: Short description, widget: text, hint: "Shown on game cards." }
+              - { name: about, label: About, widget: text, required: false, hint: "Leave a blank line between paragraphs. Links: [text](https://...)" }
+              - { name: warning, label: Content warning, widget: string, required: false, hint: "e.g. flashing lights, jumpscares. Leave empty for none." }
+
+              # --- Look ---
+              - name: accent
+                label: Accent color
+                widget: string
+                required: false
+                hint: "Hex color for buttons and highlights on this game's page, e.g. #8fb3ff"
+                pattern: ["^#[0-9a-fA-F]{3,8}$", "Use a hex color like #ff5577"]
+              - { name: image, label: Card image (16:9), widget: image, required: false }
+              - { name: imageAlt, label: Card image description, widget: string, required: false, hint: "Describe the image for screen readers." }
+              - { name: heroImage, label: Banner image (wide), widget: image, required: false }
+              - { name: heroPosition, label: Banner focus point, widget: string, required: false, default: center, hint: "Which part of the banner stays visible, e.g. 'center', '60% 40%'." }
+              - { name: homeImage, label: Home page banner image, widget: image, required: false, hint: "Only used if this game is the home page banner. Leave empty to use the game page banner." }
+              - { name: homePosition, label: Home banner focus point, widget: string, required: false, hint: "e.g. '62% center'" }
+
+              # --- Page sections ---
+              - { name: featuresTitle, label: Features heading, widget: string, required: false, default: Features }
+              - name: features
+                label: Features
+                label_singular: Feature
+                widget: list
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - name: icon
+                    label: Icon
+                    widget: select
+                    options: [food, users, moon, alert, window, phone, eye, hand, blocks, sound, sparkle, sword, trophy, map, clock]
+                  - { name: title, label: Title, widget: string }
+                  - { name: text, label: Text, widget: string }
+              - name: gallery
+                label: Gallery
+                label_singular: Image
+                widget: list
+                required: false
+                summary: "{{fields.alt}}"
+                hint: "The first image is shown full width."
+                fields:
+                  - { name: image, label: Image, widget: image }
+                  - { name: alt, label: Description, widget: string }
+              - name: updates
+                label: Updates
+                label_singular: Update
+                widget: list
+                required: false
+                summary: "{{fields.date}}: {{fields.title}}"
+                hint: "Newest first."
+                fields:
+                  - { name: date, label: Date, widget: string, hint: "e.g. November 2026" }
+                  - { name: title, label: Title, widget: string }
+                  - { name: text, label: Text, widget: string }
+              - name: faq
+                label: FAQ
+                label_singular: Question
+                widget: list
+                required: false
+                summary: "{{fields.q}}"
+                hint: "A 'found a bug?' question is added automatically."
+                fields:
+                  - { name: q, label: Question, widget: string }
+                  - { name: a, label: Answer, widget: text }
+              - name: details
+                label: Details sidebar
+                label_singular: Detail
+                widget: list
+                required: false
+                summary: "{{fields.label}}: {{fields.value}}"
+                fields:
+                  - { name: label, label: Label, widget: string }
+                  - { name: value, label: Value, widget: string }

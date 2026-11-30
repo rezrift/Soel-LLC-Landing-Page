@@ -1,0 +1,38 @@
+name: Update stats
+
+# Every 15 minutes: fetch live Roblox numbers for every game in
+# site/data/games.json and commit site/data/stats.json. The
+# "Build and deploy site" workflow then publishes the new numbers.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch numbers from Roblox
+        shell: powershell
+        run: ./scripts/update-stats.ps1
+      - name: Commit if changed
+        shell: bash
+        run: |
+          git config user.name "soel-stats-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/stats.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Update live stats"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
