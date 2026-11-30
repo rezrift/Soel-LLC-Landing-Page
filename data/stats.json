@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-29T21:37:48.881Z",
+  "generatedAt": "2026-11-30T02:56:40.614Z",
   "games": {
     "midnight-hours": {
-      "playing": 8,
-      "visits": 30947020,
+      "playing": 14,
+      "visits": 30947521,
       "peakPlaying": 65,
       "peakTrackingStartedAt": "2026-09-03T14:56:41.589Z"
     },
     "asmr-dominoes": {
       "playing": 0,
-      "visits": 9023,
+      "visits": 9026,
       "peakPlaying": 4,
       "peakTrackingStartedAt": "2026-09-03T14:56:41.589Z"
     }
