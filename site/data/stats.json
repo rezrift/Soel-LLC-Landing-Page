@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-25T16:25:44.375Z",
+    "generatedAt":  "2026-12-25T21:25:45.691Z",
     "games":  {
                   "hungry-cube":  {
                                       "playing":  0,
@@ -10,8 +10,8 @@
                                       "placeId":  135802981731116
                                   },
                   "midnight-hours":  {
-                                         "playing":  0,
-                                         "visits":  30980470,
+                                         "playing":  1,
+                                         "visits":  30980521,
                                          "peakPlaying":  65,
                                          "peakTrackingStartedAt":  "2026-09-03T14:56:41.589Z",
                                          "universeId":  3685189839,
