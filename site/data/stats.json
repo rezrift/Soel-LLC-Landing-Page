@@ -1,17 +1,17 @@
 {
-    "generatedAt":  "2026-12-26T19:01:31.904Z",
+    "generatedAt":  "2026-12-26T22:46:51.407Z",
     "games":  {
                   "hungry-cube":  {
                                       "playing":  0,
-                                      "visits":  27010,
+                                      "visits":  27011,
                                       "peakPlaying":  2,
                                       "peakTrackingStartedAt":  "2026-11-12T18:14:27.827Z",
                                       "universeId":  10773940106,
                                       "placeId":  135802981731116
                                   },
                   "midnight-hours":  {
-                                         "playing":  2,
-                                         "visits":  30980704,
+                                         "playing":  0,
+                                         "visits":  30980752,
                                          "peakPlaying":  65,
                                          "peakTrackingStartedAt":  "2026-09-03T14:56:41.589Z",
                                          "universeId":  3685189839,
@@ -19,7 +19,7 @@
                                      },
                   "asmr-dominoes":  {
                                         "playing":  0,
-                                        "visits":  9252,
+                                        "visits":  9253,
                                         "peakPlaying":  4,
                                         "peakTrackingStartedAt":  "2026-09-03T14:56:41.589Z",
                                         "universeId":  10632604453,
